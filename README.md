@@ -44,6 +44,26 @@ I've been on both sides.
 
 ---
 
+## 🚀 Featured projects
+
+### [blog-events](https://github.com/lalitbagga/blog-events) · Event-driven serverless pipeline on AWS
+Running in production behind [my blog](https://blog.lalitbagga.com). Publishing a post sends one signed event that fans out to separate consumers: a push notification to my phone and a double opt-in email subscription flow.
+
+- **API Gateway → Lambda → SNS → SQS** with dead-letter queues, CloudWatch alarms and DynamoDB idempotency
+- **No stored AWS keys:** Vercel OIDC trades a short-lived token for temporary credentials
+- **Terraform** for everything, 69 unit tests, CI on every push
+- README covers the trade-offs, failure tests (with the ones not done yet) and postmortems
+
+`AWS` `Terraform` `Lambda` `SNS` `SQS` `API Gateway` `DynamoDB` `SES` `Python`
+
+### [Three-Tier-Infra](https://github.com/lalitbagga/Three-Tier-Infra) · Three-tier architecture on AWS with Terraform
+VPC, ECS Fargate, ALB, RDS, bastion host and Prometheus/Grafana monitoring.
+
+### [terraform-drift-aws](https://github.com/lalitbagga/terraform-drift-aws) · Terraform drift detection
+CodeBuild, SNS, SQS and Lambda to detect infrastructure drift and classify it by severity.
+
+---
+
 ## ⚙️ What I Work With
 
 **Cloud & Infrastructure**
