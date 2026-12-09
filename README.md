@@ -9,6 +9,7 @@ I like both sides of the work. Knowing how an application is built makes me bett
 
 - **Software Engineering:** TypeScript, React, Next.js, React Native, Node.js, GraphQL
 - **Cloud & Infrastructure:** AWS, Terraform, Kubernetes, EKS, Docker, Helm, CloudFront, WAF, IAM / OIDC
+- **Serverless & Messaging:** Lambda, API Gateway, SNS, SQS, DynamoDB, SES
 - **CI/CD & Observability:** GitHub Actions, ECR, GitOps, Prometheus, Grafana, Tailscale
 
 **Certifications**
